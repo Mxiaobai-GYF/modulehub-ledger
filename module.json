@@ -1,0 +1,17 @@
+{
+  "id": "one-ledger",
+  "name": "OneLedger 账本",
+  "version": "2.0.0",
+  "entry": "index.jsx",
+  "permissions": ["storage.read", "storage.write", "events.emit"],
+  "storageKeys": [
+    "ledger.records.v3",
+    "ledger.meta.v3",
+    "ledger.books.v3",
+    "ledger.book.v3",
+    "ledger.merchant.books.v3",
+    "ledger.merchant.meta.v3",
+    "ledger.merchant.records.v3",
+    "ledger.merchant.book.v3"
+  ]
+}

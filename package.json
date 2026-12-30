@@ -1,0 +1,7 @@
+{
+  "name": "one-ledger-module",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "OneLedger 账本模块（接入 ModuleHub 模块汇壳，数据层与 v2.0.0 兼容）"
+}
